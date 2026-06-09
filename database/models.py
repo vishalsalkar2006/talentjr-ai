@@ -68,3 +68,23 @@ class YouTubeContent(Base):
     script = Column(Text)
 
     status = Column(String(50))
+
+class VideoScene(Base):
+
+    __tablename__ = "video_scenes"
+
+    id = Column(Integer, primary_key=True)
+
+    article_id = Column(Integer)
+
+    scene_number = Column(Integer)
+
+    scene_title = Column(String(255))
+
+    narration = Column(Text)
+
+    image_prompt = Column(Text)
+
+    image_url = Column(Text)
+
+    audio_url = Column(Text)
